@@ -1,0 +1,63 @@
+cff-version: 1.2.0
+title: "BerauLex: A Multi-Source Lexical Dataset and Initial Corpus for Digital Documentation of the Berau Language"
+message: "If you use BerauLex, please cite this repository and the accompanying paper."
+type: dataset
+authors:
+  - family-names: "Rahmadi"
+    given-names: "Novianto"
+repository-code: "https://github.com/novay/beraulex"
+url: "https://github.com/novay/beraulex"
+version: "0.1.0-alpha"
+date-released: "2026-06-08"
+abstract: >
+  BerauLex is a dataset project for the digital documentation of the Berau
+  language, a regional language of East Kalimantan, Indonesia. It is designed
+  as a curated multi-source lexical dataset and initial corpus built from
+  Berau/Barrau dictionaries, manually transcribed video excerpts, relevant
+  social media comments, and local news or article excerpts containing Berau
+  language elements. The dataset is intended to support language documentation,
+  lexical lookup, spelling variant analysis, and future low-resource NLP
+  research for regional languages in Indonesia.
+keywords:
+  - Berau language
+  - Barrau
+  - Banua
+  - lexical dataset
+  - initial corpus
+  - low-resource language
+  - language documentation
+  - Indonesian local languages
+  - NLP
+license: "LicenseRef-BerauLex-Restricted-Research-Use"
+preferred-citation:
+  type: article
+  title: "BerauLex: Pengembangan Dataset Leksikal dan Korpus Awal Multi-Sumber untuk Dokumentasi Digital Bahasa Berau"
+  authors:
+    - family-names: "Rahmadi"
+      given-names: "Novianto"
+  journal: "To be announced"
+  year: 2026
+  notes: "Paper under development"
+references:
+  - type: book
+    title: "Kamus Bahasa Berau Banua' Kalimantan Timur: Indonesia--Berau, Berau--Indonesia"
+    authors:
+      - family-names: "Ithur"
+        given-names: "Saprudin"
+      - family-names: "Rezkyana"
+        given-names: "Eriska"
+      - family-names: "Saprudin"
+        given-names: "Nornaningsih S."
+    publisher:
+      name: "Pustaka Pelajar"
+    year: 2022
+    isbn: "978-623-236-302-1"
+  - type: book
+    title: "Kamus Bahasa Barrau"
+    authors:
+      - family-names: "Basyara"
+        given-names: "Muhammad"
+    publisher:
+      name: "Deepublish"
+    year: 2023
+    isbn: "978-623-02-6158-9"
